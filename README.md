@@ -302,3 +302,39 @@ Extracted from operational experience with Max agent (2 months, January-March 20
 
 **Maintainer:** Luca Licata  
 **GitHub:** https://github.com/Diomede81/agent-memory-bootstrap
+
+## Session Context Capture
+
+To enable 90%+ continuity between sessions (instead of 70%), use **session context capture** at the end of each significant work session.
+
+### Quick Guide
+
+At end of session, add to `memory/YYYY-MM-DD.md`:
+
+```markdown
+## Session Context - YYYY-MM-DD
+
+**Main Focus:** [What we worked on - 1 sentence]
+
+**How We Got Here:**
+1. Started with X
+2. Led to Y
+3. You pushed back on Z
+4. Final approach
+
+**Key Decisions & Reasoning:**
+- **Decision:** Why we chose this
+
+**What's Ready:** ✅ [completed items]
+**What's Designed:** [planned items]
+**What Might Matter Tomorrow:** [options - your call]
+
+**Session Stats:** Duration, GitHub activity, files
+**Tomorrow's Pickup:** [expected continuity level]
+```
+
+**Cost:** 2-3 minutes  
+**Benefit:** Saves 10+ minutes next session + better continuity
+
+**Full guide:** [docs/session-context-guide.md](docs/session-context-guide.md)
+
