@@ -1,0 +1,23 @@
+# Node modules (if any scripts use Node.js)
+node_modules/
+
+# Test workspaces
+test-agent/
+*.test/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets (never commit)
+*.age
+*.key
+*.pem
+.secrets/
