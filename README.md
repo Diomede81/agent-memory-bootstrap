@@ -338,3 +338,66 @@ At end of session, add to `memory/YYYY-MM-DD.md`:
 
 **Full guide:** [docs/session-context-guide.md](docs/session-context-guide.md)
 
+
+---
+
+## Complete Documentation
+
+### Core System Guides
+
+- **[Complete Memory Management System](docs/memory-management-system.md)** - Comprehensive end-to-end guide:
+  - File organization & decision trees
+  - Pre-compression canonicalization workflow
+  - LCM integration patterns
+  - Session context capture
+  - Daily operations checklists
+  - Optimization workflows
+
+- **[Project Structure Process](docs/project-structure-process.md)** - How to organize project memory:
+  - Standard file structure (README, tools, config, etc.)
+  - File type definitions & when to use each
+  - Decision trees for categorization
+  - Templates & real-world examples
+  - Anti-patterns to avoid
+
+### Specific Workflows
+
+- **[LCM Integration](docs/lcm-integration.md)** - Using OpenClaw's conversation compression:
+  - How LCM works with file-based memory
+  - Pre-compression canonicalization
+  - Using LCM tools (grep, expand, describe)
+  - Facts to files, narrative to summaries
+
+- **[Session Context Guide](docs/session-context-guide.md)** - End-of-session context capture:
+  - Template for session context
+  - How we got here (decision flow)
+  - What's ready vs designed
+  - Achieving 90%+ continuity
+
+### Reference
+
+- **[AGENTS.md Example](docs/AGENTS-example.md)** - Complete task checklist template with:
+  - Pre-compression canonicalization checklist
+  - Session context capture steps
+  - Feedback loop process
+  - Agent-specific workflows
+
+- **[Example Session Log](docs/example-session-log.md)** - Real-world session showing:
+  - Session context in practice
+  - Decision reasoning capture
+  - What matters tomorrow
+
+---
+
+## Quick Links by Use Case
+
+| I Want To... | Read This |
+|--------------|-----------|
+| Set up a new agent | [Quick Start](#quick-start) + [bootstrap script](scripts/bootstrap-agent.sh) |
+| Understand the full system | [Complete Memory Management System](docs/memory-management-system.md) |
+| Organize a new project | [Project Structure Process](docs/project-structure-process.md) |
+| Integrate with LCM | [LCM Integration](docs/lcm-integration.md) |
+| Improve session continuity | [Session Context Guide](docs/session-context-guide.md) |
+| Add task checklists | [AGENTS.md Example](docs/AGENTS-example.md) |
+| See it in action | [Example Session Log](docs/example-session-log.md) |
+
